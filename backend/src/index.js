@@ -37,6 +37,9 @@ if (process.env.NODE_ENV === "production") {
 }
 
 server.listen(PORT, () => {
+
+  console.log("PORT:", process.env.PORT);
+  // console.log("MONGO_URI:", process.env.MONGO_URI);
   console.log("server is running on PORT:" + PORT);
   connectDB();
 });
